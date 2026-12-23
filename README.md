@@ -20,12 +20,17 @@
                                        __________________________________
 ```
 
-# Salut la compagnie 👋
+# Salut la compagnie👋
 
 ## Bienvenue sur mon profil **Eric Gouife**
 
-Je suis un jeune developpeur en Python et les avis populaire m'interesse
-Faut s'interesser à la culture des fois.
+💻 I'm a young developer interested in **Python, Java, React, HTML, and many other technologies**.  
+🚀 I've worked on several school projects and I'm always excited to learn, build new things, and take on new challenges.  
+🔐 I'm also passionate about **cybersecurity** and enjoy practicing and exploring security concepts in my home lab.  
+♟️ I'm a big chess enthusiast and video game lover. I even developed my own chess game — feel free to check it out in my repositories!  
+🤝 I'm an empathetic, thoughtful, and friendly person who enjoys teamwork, sharing ideas, and growing through collaboration.
+
+**Always learning, always building!** 🌱
 
 
 <!--
